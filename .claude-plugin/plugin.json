@@ -1,7 +1,7 @@
 {
   "name": "dfsos",
   "displayName": "dfsOS",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "dfsOS DFS research: free lessons, news, weather, Playbook, accuracy & 7-sport logs; Pro unlocks projections, Game Style field, sims & Battle Royale; All-Access profiles & Sweat Station.",
   "author": {
     "name": "dfsOS",
@@ -10,6 +10,9 @@
   "homepage": "https://dfsos.com",
   "repository": "https://github.com/tigervol/dfsos-plugin",
   "privacyPolicyUrl": "https://dfsos.com/privacy",
+  "termsOfServiceUrl": "https://dfsos.com/terms",
+  "supportUrl": "https://dfsos.com/connect",
+  "documentationUrl": "https://dfsos.com/connect/claude",
   "license": "MIT",
   "keywords": [
     "dfs",
