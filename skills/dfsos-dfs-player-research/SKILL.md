@@ -83,6 +83,6 @@ visible `contests` for your plan). Call with `contest_id` (and optional
 `include_swings: true`) to read the user's claimed DraftKings entries, projected
 cash/win probabilities, and top swings.
 Always quote `equity_updated_at` and `scores_updated_at` so freshness is explicit;
-if no DraftKings username is claimed, instruct the user to claim it in dfsOS
-account settings (`https://dfsos.com/settings`). Sweat Station here is strictly
+if no DraftKings username is claimed, instruct the user to claim it in their
+dfsOS account settings. Sweat Station here is strictly
 read-only — never provide late-swap or lineup-change recommendations.
